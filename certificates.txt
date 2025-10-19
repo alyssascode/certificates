@@ -1,0 +1,8 @@
+AWS:
+- Advanced Testing Practices
+- Intro to Databases
+
+Unique System Skills
+AWS/DevOps: A
+Python: A
+Selenium: A
